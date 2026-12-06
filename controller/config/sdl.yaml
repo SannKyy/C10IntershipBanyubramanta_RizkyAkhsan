@@ -1,0 +1,17 @@
+# Layout SDL (default package joy di ROS 2 Jazzy): Xbox dan PS4 lewat kabel USB
+joy_controller:
+  ros__parameters:
+    axis_x: 1          # stick kiri vertikal
+    axis_y: 0          # stick kiri horizontal
+    axis_yaw: 2        # stick kanan horizontal
+    axis_depth: 3      # stick kanan vertikal
+    dpad_as_buttons: true
+    btn_dpad_up: 11
+    btn_dpad_down: 12
+    btn_dpad_left: 13
+    btn_dpad_right: 14
+    btn_arm: 6         # Start (PS4: Options)
+    btn_disarm: 4      # Back  (PS4: Share)
+    btn_mode: 3        # Y     (PS4: Triangle)
+    deadzone: 0.1
+    joy_timeout: 0.5

@@ -1,0 +1,10 @@
+# Hasil build ROS 2 (jika workspace dijadikan repo)
+build/
+install/
+log/
+
+# Python / editor
+__pycache__/
+*.pyc
+*.swp
+.vscode/
